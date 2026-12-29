@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mpp"
-version = "1!0.0.1798151088"
+version = "1!0.0.1798510379"
 description = "writes paths given as args to messagepacked bytes to stdout"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
