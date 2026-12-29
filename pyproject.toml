@@ -6,12 +6,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mpp"
-version = "1!0.0.1798511130"
+version = "1!0.0.1798517680"
 description = "writes paths given as args to messagepacked bytes to stdout"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
-dependencies = []
+dependencies = [
+    "msgpack",
+]
 license = "ISC"
 requires-python = ">=3.11"
 
